@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <title>Cricket – Mein Lieblingssport</title>
+</head>
+<body style="background-color: #11ff00;">
+
+    <nav>
+        <a href="Sohan_XtraUpdated.html">Home</a> |
+        <a href=PCMKSE.html>Physik, Chemie, Mathe &amp; Informatik</a> |
+        <a href="https://www.chess.com" target="_blank" rel="noopener noreferrer">chess.com</a>
+    </nav>
+    <hr>
+
+    <h1 style="background-color: #0050ff;">Cricket – Spannung, Taktik und Teamgeist</h1>
+    <p style="background-color: #ff3c00;">Cricket ist einer der beliebtesten Sportarten der Welt und verbindet Ausdauer, Präzision und clevere Taktik.
+        Zwei Mannschaften mit jeweils elf Spielern treten gegeneinander an: Während ein Team schlägt (<strong>Batting</strong>)
+        und möglichst viele Punkte (<strong>Runs</strong>) sammelt, versucht das andere Team durch geschicktes Werfen (<strong>Bowling</strong>)
+        und Fangen (<strong>Fielding</strong>) genau das zu verhindern.</p>
+    <img src="https://tse1.mm.bing.net/th/id/OIP.Ac4D4lwdtGzH5_kqIFTK2gHaEy?r=0&pid=Api&h=220&P=0" alt="Ein Cricket-Spiel im Stadion mit Batter, Bowler und Wicketkeeper">
+    <p style="background-color: #ffffff;"><small>Ein internationales Cricket-Match auf dem Rasen (Quelle: Reuters).</small></p>
+
+    <h2>Die drei wichtigsten Spielformate</h2>
+    <dl>
+        <dt><strong>Test Cricket</strong></dt>
+        <dd>Länge: Bis zu 5 Tage</dd>
+        <dd>Besonderheit: Das traditionellste Format mit weißen Trikots und einem roten Ball</dd>
+
+        <dt><strong>ODI (One Day International)</strong></dt>
+        <dd>Länge: 50 Overs pro Team</dd>
+        <dd>Besonderheit: Dauert einen ganzen Tag – bekannt durch die Cricket-Weltmeisterschaft</dd>
+
+        <dt><strong>T20 (Twenty20)</strong></dt>
+        <dd>Länge: 20 Overs pro Team</dd>
+        <dd>Besonderheit: Sehr schnell, actionreich und oft nach rund 3 Stunden entschieden</dd>
+    </dl>
+
+    <h2>Warum mich Cricket fasziniert</h2>
+    <ul>
+        <li><strong>Taktische Tiefe:</strong> Jede Feldaufstellung, jeder Wurf und jede Wetterbedingung kann das Spiel drehen.</li>
+        <li><strong>Spannung bis zum letzten Ball:</strong> Gerade im T20- und ODI-Cricket entscheidet oft erst das letzte Over über Sieg oder Niederlage.</li>
+        <li><strong>Internationale Turniere:</strong> Große Turniere wie der ODI World Cup oder der T20 World Cup sorgen weltweit für riesige Begeisterung.</li>
+    </ul>
+
+</body>
+</html>
