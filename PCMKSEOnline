@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <title>Physik, Chemie, Mathe &amp; Informatik in Klasse 9</title>
+</head>
+
+<body style="background-color: #ff9900;">
+<nav>
+    <a href="Sohan_XtraUpdated.html">Home</a> |
+    <a href="CricketTER.html">Cricket</a> |
+    <a href="https://www.chess.com" target="_blank" rel="noopener noreferrer">chess.com</a>
+</nav>
+<hr>
+
+<h1 style="background-color: #c700ff; color: #ffea00">Warum Physik, Chemie, Mathe und Informatik in der 9. Klasse wichtig sind</h1>
+<p>In der 9. Klasse werden Naturwissenschaften, Mathematik und Informatik deutlich spannender und anspruchsvoller.
+    Statt nur einzelne Fakten zu lernen, verstehen wir immer besser,
+    wie die natürliche und die digitale Welt aufgebaut sind und funktionieren.</p>
+
+<h2 style="background-color: #ff8300;">Mathematik</h2>
+<p>Mathe ist das Werkzeug hinter fast allem: Gleichungen, Funktionen, Geometrie und Wahrscheinlichkeiten schulen
+    logisches Denken und Problemlösen. Im Alltag hilft Mathe beim Einschätzen von Zahlen,
+    beim strukturierten Argumentieren und als Grundlage für Physik, Informatik und viele andere Fächer.</p>
+
+<h2 style="background-color: #ff0000;">Physik</h2>
+<p>Physik erklärt Bewegung, Kräfte, Energie, Strom und Wellen. Für einen Neuntklässler wird greifbar, warum ein Ball so fliegt, wie er fliegt,
+    wie elektrische Schaltungen arbeiten oder wie Energie umgewandelt wird – von Technik und Sport bis hin zu modernen Geräten im Alltag.</p>
+
+<h2 style="background-color: DodgerBlue;">Chemie</h2>
+<p>Chemie zeigt, woraus Stoffe bestehen und wie sie sich verändern – etwa bei Reaktionen, Säuren und Basen oder
+    in Umwelt und Ernährung. In der 9. Klasse verbinden wir Beobachtungen im Alltag mit Teilchenmodellen und
+    Formeln und verstehen besser, wie Materialien, Medikamente oder Reinigungs- und Lebensmittelprozesse funktionieren.</p>
+
+<h2 style="background-color: #5e00ff;">Informatik</h2>
+<p>Informatik zeigt, wie Informationen verarbeitet, gespeichert und automatisiert werden – von Algorithmen und Programmierung bis
+    hin zu Datenstrukturen und digitaler Sicherheit. In der 9. Klasse hilft sie dabei, komplexe Aufgaben in klare Schritte
+    zu zerlegen und digitale Werkzeuge kritisch und kreativ zu nutzen.</p>
+
+<h2 style="color: darkslategray">Welche Rolle sie im Leben eines Neuntklässlers spielen</h2>
+<p>Zusammen helfen diese vier Fächer dabei, Fragen nicht einfach hinzunehmen, sondern zu hinterfragen, zu prüfen und eigene Lösungswege zu
+    entwickeln. Außerdem legen sie in der 9. Klasse ein wichtiges Fundament für die Oberstufe, spätere Berufswünsche und Wettbewerbe.</p>
+
+</body>
+</html>
