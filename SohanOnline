@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <title> Meine erste Website &amp; Blog </title>
+</head>
+
+<body style="background-color: DodgerBlue;">
+
+    <nav>
+        <a href="PCMKSE.html">Physik, Chemie, Mathe &amp; Informatik</a> |
+        <a href="CricketTER.html">Cricket</a> |
+        <a href="https://www.chess.com" target="_blank" rel="noopener noreferrer">chess.com</a>
+    </nav>
+
+    <h1 style="background-color: #ff0000; color: black;"><strong> Meine erste Webseite </strong></h1>
+    <p> Hier entsteht meine erste Webseite.<br>
+        Ich erzähle etwas zu mir und schreibe dann einen
+        Absatz über ein interessantes Thema.
+    </p>
+    <hr>
+    <h2 style="background-color: #ff8c00;"> Über mich </h2>
+    <ul style="color: white">
+            <li> Mein Name ist Sohan Nandi. </li>
+            <li> Ich wohne jetzt in Ratingen, Deutschland </li>
+            <li> Ich gehe in die 9. Klasse </li>
+            <li> Mein liebstes Hobby ist programmieren </li>
+    </ul>
+
+    <h2 style="background-color:#00ff08;">Ich interessiere mich für Programming</h2>
+
+    <p> Programming ist eine sehr faszinierendes Tätigkeit, mit der man mit
+        dem Computer kommunizieren kann und Leben besser macht.</p>
+    <h3 style="background-color:#ff00ae;">Mein Lieblingstier</h3>
+    <ol>
+        <li>Katzen</li>
+        <li>Hunde
+            <ul>
+                <li>Dackel</li>
+                <li>Schäferhund</li>
+                <li>Boxer</li>
+            </ul>
+        </li>
+        <li>Pferde</li>
+        <li>Fische
+            <ul>
+                <li>Hecht</li>
+                <li>Karpfen</li>
+             </ul>
+        </li>
+        <li>Vögel
+            <ul>
+                <li>Wellensittich</li>
+                <li>Kanarienvogel</li>
+            </ul>
+        </li>
+    </ol>
+
+    <img src="https://yt3.googleusercontent.com/ytc/AIdro_mJjTLoLST7mZiyDZ5wazwI7jv2izqY_3OwBp4BrVLTPpg=s900-c-k-c0x00ffffff-no-rj"
+         alt="Description" style="max-width: 75%; height: auto;">
+    <br>
+    <br>
+    <strong><em>Wenn du noch mehr über mich wissen willst, klicken sie gerne hier</em></strong>
+    <br>
+
+    <a href="https://www.youtube.com/@sohannandi8520">Meine Y-T Kanal</a>
+
+
+</body>
+</html>
